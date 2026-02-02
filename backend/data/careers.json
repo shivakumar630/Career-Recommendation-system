@@ -1,0 +1,6 @@
+{
+  "Data Scientist": ["python", "sql", "statistics", "machine learning"],
+  "Web Developer": ["html", "css", "javascript", "react"],
+  "Cyber Security Analyst": ["linux", "python", "security", "networking"],
+  "Cloud Engineer": ["aws", "linux", "docker", "networking"]
+}

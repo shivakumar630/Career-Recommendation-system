@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>career recommendation Engine</title>
+</head>
+<body>
+    
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 90%;
+            max-width: 500px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        textarea {
+            width: 100%;
+            height: 90px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            resize: none;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: #2980b9;
+        }
+
+        .results {
+            margin-top: 20px;
+        }
+
+        .result-card {
+            background: #f8f9fa;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            border-left: 4px solid #3498db;
+        }
+
+        .career-name {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        .match-score {
+            color: #27ae60;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Career Recommendation</h1>
+        <p>Enter your skills and get career suggestions</p>
+
+        <label for="skills">Your Skills (comma separated)</label>
+        <textarea id="skills" placeholder="Example: Python, SQL, Linux,Java,frontend skills"></textarea>
+
+        <button>Get Recommendations</button>
+
+        <!-- Results Section -->
+        <div class="results">
+            <div class="result-card">
+                <div class="career-name">Data Scientist</div>
+                <div class="match-score">Match: 50%</div>
+            </div>
+
+            <div class="result-card">
+                <div class="career-name">Cyber Security Analyst</div>
+                <div class="match-score">Match: 50%</div>
+            </div>
+        </div>
+
+        <footer>
+            Career Recommendation Engine • MVP
+        </footer>
+    </div>
+
+
+</body>
+</html>
